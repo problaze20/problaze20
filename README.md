@@ -1,8 +1,6 @@
-## Halo Or Hello
+## Hi
 
-he/him
-Im working on stuff like that this and nothing
-you cant __REACH__ Me BECAUSE IDK bruh.
-I Know Luau, and Javascript
-
-PLEASE TEACH ME TO PYTHON PLS PLS.
+I don't Speak very much but i love to sip Matcha
+```
+console.log("Hai")
+```
